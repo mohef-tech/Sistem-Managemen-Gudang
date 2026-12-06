@@ -1,14 +1,5 @@
 # Project 1 Aplikasi Gudang dengan Laravel 11 by TIM IT Clarice
 
-📌 Sudah Clone Proyek, dengan perintah :
-```sh
-git clone https://github.com/Mohammed-SC/gudang-selamat.git
-```
-kemudian
-```sh
-cd gudang-selamat
-```
-
 ##1️⃣ **Install Laravel Dependencis**
 Untuk menginstal semua paket Laravel yang diperlukan. 
 ```sh
@@ -32,9 +23,9 @@ langsung aja
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
-DB_DATABASE=slamet
-DB_USERNAME=root
-DB_PASSWORD=
+DB_DATABASE=nama_database
+DB_USERNAME=username_mysql
+DB_PASSWORD=password_mysql
 ```
 **Pastikan database sudah terkoneksi dengan MySQL Laragon**
 
@@ -44,9 +35,7 @@ php artisan migrate --seed
 ```
 **🚀Ini akan memperbarui tabel database sesuai skema Laravel.**
 
-UserLogin :
-<br>user : admin
-<br>password : arjuna123
+Kredensial login tidak ditulis di README ini demi keamanan.
 
 ## Untuk menjaga orsinil file, siahkan pakai branch!!!
 ```sh
@@ -100,10 +89,12 @@ git branch -a
 git checkout -b namaBranch origin/namaBranch
 ```
 
+
 Jika tidak bisa, remote branch
 ```sh
 git fetch --all
 ```
+
 
 
 3️⃣ Pindah ke branch yang mau dituju
@@ -112,11 +103,11 @@ git checkout namaBranch
 ``
 
 
+
 4️⃣pull dari brach yang dipilih
 ```sh
 git pull origin namaBranch
 ```
-
 
 
 
