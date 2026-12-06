@@ -1,115 +1,39 @@
-# Project 1 Aplikasi Gudang dengan Laravel 11 by TIM IT Clarice
+# Sistem Management Gudang — Clarice Beauty Mojokerto
 
-##1️⃣ **Install Laravel Dependencis**
-Untuk menginstal semua paket Laravel yang diperlukan. 
-```sh
+Sistem manajemen gudang berbasis Laravel untuk **Clarice Beauty Mojokerto**: otomatisasi stok dan tracking produk, menggantikan pencatatan stok manual.
+
+Dibangun oleh **TIM IT Clarice**.
+
+## Masalah yang Diselesaikan
+
+Stok produk yang beragam dan bergerak cepat sulit dilacak secara manual: pergerakan barang tidak tercatat rapi dan pengecekan fisik memakan waktu. Sistem ini mencatat stok dan pergerakan produk dalam satu tempat, sehingga stok selalu bisa dilacak dan dipertanggungjawabkan.
+
+## Fitur
+
+- **Otomatisasi stok:** pencatatan dan pemantauan stok produk dalam satu sistem.
+- **Tracking produk:** stok dan pergerakan produk tercatat dan terlacak.
+- **Dukungan spreadsheet:** PhpSpreadsheet tersedia untuk pengolahan data spreadsheet.
+- **Alur kerja tim:** pengerjaan terorganisir lewat branch Git per tugas, dengan migrasi database dan seeder yang konsisten untuk semua anggota tim.
+- **Antarmuka modern:** dibangun dengan Vite + Tailwind CSS.
+
+Screenshot dan demo belum tersedia di repository ini.
+
+## Stack
+
+Laravel 11, PHP 8.2, MySQL, Vite + Tailwind CSS, PhpSpreadsheet. Database dijalankan di MySQL (Laragon untuk pengembangan lokal).
+
+## Menjalankan Secara Lokal
+
+```bash
 composer install
-```
-##2️⃣ **Buat dan Atur File** `.env`Laravel 
-```sh
 cp .env.example .env
-```
-Lalu generate aplikasi key
-```sh 
 php artisan key:generate
-```
-
-##3️⃣Setup database :
-
-langsung aja
-
-##4️⃣edit file .env untuk konfigurasi Database <br>
-```sh
-DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
-DB_PORT=3306
-DB_DATABASE=nama_database
-DB_USERNAME=username_mysql
-DB_PASSWORD=password_mysql
-```
-**Pastikan database sudah terkoneksi dengan MySQL Laragon**
-
-##5️⃣Jalankan Perintah
-```sh
 php artisan migrate --seed
-```
-**🚀Ini akan memperbarui tabel database sesuai skema Laravel.**
-
-Kredensial login tidak ditulis di README ini demi keamanan.
-
-## Untuk menjaga orsinil file, siahkan pakai branch!!!
-```sh
-git checkout template
+php artisan serve
 ```
 
-##Setelah melakukan perubahan pada apa yang dikerjakan
-→ Tambahkan perubahan
-```sh
-git add .
-```
-→ Simpan perubahan
-***WAJIB ISI COMMIT dengan keterangan !!!***
-```sh
-git commit -m "Deskripsi perubahan"
-```
-Lakukan ini jika ada konflig
-<br>```git pull origin main --rebase``` → Ambil update terbaru sebelum push
-<br>→ Kirim perubahan ke GitHub
-```sh
-git push origin main
-```
-<br>
-##Mengupdate dari apa yang dikerjakan rekan tim
+Kredensial dan konfigurasi database diatur di file `.env` masing-masing dan tidak ditulis di README ini.
 
-<br>→ Tarik update terbaru
-```sh
-git pull origin main
-```
-<br>→ Jika ada perubahan dependensi
-```
-composer install & npm install
-```
-<br>→ Jika ada update database
-```
-php artisan migrate
-``` 
-#Konfigurasi branch 
+## Butuh Sistem Gudang Serupa?
 
-
-1️⃣ cek Branch yang ada
-
-```sh
-git branch -a
-```
-
-
-2️⃣ Jika tidak ada Branch yang dituju
-
-```sh
-git checkout -b namaBranch origin/namaBranch
-```
-
-
-Jika tidak bisa, remote branch
-```sh
-git fetch --all
-```
-
-
-
-3️⃣ Pindah ke branch yang mau dituju
-``sh
-git checkout namaBranch
-``
-
-
-
-4️⃣pull dari brach yang dipilih
-```sh
-git pull origin namaBranch
-```
-
-
-
-
-##SEMANGAT🔥❤️‍🔥
+Mohef Tech membangun sistem gudang dan inventaris untuk toko dan usaha: stok, tracking produk, dan laporan yang rapi. Konsultasikan kebutuhan gudang Anda lewat WhatsApp: [Hubungi Mohef Tech](https://wa.me/6282336744354).
